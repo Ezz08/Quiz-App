@@ -42,8 +42,13 @@ While building this project, I practiced:
 
 ## 💻 Live Demo
 
-[[Add your live demo link here]](https://ezz08.github.io/Quiz-App/)
+https://ezz08.github.io/Quiz-App/
 
 ## 📸 Screenshots
 
-[Add project screenshots here]
+### Quiz Screen
+![Quiz Screen](./screenshots/quiz.png)
+![Quiz Screen](./screenshots/quiz1.png)
+
+### Result Screen
+![Result Screen](./screenshots/result.png)
